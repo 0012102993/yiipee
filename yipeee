@@ -1,0 +1,36 @@
+import random
+import time
+
+meme_dict = {"Paia": "Algo chato ou sem graça",
+"Nossa, uma Hello Kitty dessas?": "Significa que alguém é muito soft* ou fofo para fazer algo (*ver soft no dicionário)",
+"Soft": "elogio: algo ou alguém fofo ou suave/insulto: dizer que alguém é fracote.",
+"Cringe": "Algo ou alguém é vergonhoso",            
+"Stalkear": "Xeretar a vida de alguém online",
+"POV:": "O ponto de visão de algo ou alguém em alguma coisa (Point Of Vision)",
+"Delulu": "Delusional (iludido-a), alguém que acredita em algo irreal.",
+"Shippar": "Torcer por um casal, seja ele real ou fictício",
+"Hater": "pessoa que está constantemente criticando os outros",           
+"Biscoitar": "postar algo apenas para chamar a atenção"
+            }
+print("Seja bem vindo ao seu dicionário da modernidade, pessoa idosa!")
+
+time.sleep(2)
+
+print("deseja ver uma palavra aleatória ou pesquisar sua dúvida? digite 1 para ver a palavra aleatória ou digite 2 para a pesquisa.")
+
+time.sleep(2)
+
+x = input("qual vai ser sua escolha?")
+
+if x == "2":
+    word = input("Digite uma palavra moderna que você não entende (escreva a palavra toda com a primeira letra maiúscula): ")
+    
+    if word in meme_dict.keys():
+        print(meme_dict[word])
+    else:
+        print("desculpe, essa palavra não existe!")
+if x == "1":
+    print("ótimo! sua palvra aleatória é...")
+    time.sleep(3)
+    key = random.choice(list(meme_dict.keys()))
+    print(key, ":", meme_dict[key])
